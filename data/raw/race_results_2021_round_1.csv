@@ -1,0 +1,21 @@
+season,round,race_name,circuit_name,driver,driver_code,constructor,grid,position,points,laps,status
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Lewis Hamilton,HAM,Mercedes,2,1,25,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Max Verstappen,VER,Red Bull,1,2,18,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Valtteri Bottas,BOT,Mercedes,3,3,16,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Lando Norris,NOR,McLaren,7,4,12,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Sergio Pérez,PER,Red Bull,0,5,10,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Charles Leclerc,LEC,Ferrari,4,6,8,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Daniel Ricciardo,RIC,McLaren,6,7,6,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Carlos Sainz,SAI,Ferrari,8,8,4,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Yuki Tsunoda,TSU,AlphaTauri,13,9,2,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Lance Stroll,STR,Aston Martin,10,10,1,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Kimi Räikkönen,RAI,Alfa Romeo,14,11,0,56,Finished
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Antonio Giovinazzi,GIO,Alfa Romeo,12,12,0,55,+1 Lap
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Esteban Ocon,OCO,Alpine F1 Team,16,13,0,55,+1 Lap
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,George Russell,RUS,Williams,15,14,0,55,+1 Lap
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Sebastian Vettel,VET,Aston Martin,20,15,0,55,+1 Lap
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Mick Schumacher,MSC,Haas F1 Team,18,16,0,55,+1 Lap
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Pierre Gasly,GAS,AlphaTauri,5,17,0,52,Retired
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Nicholas Latifi,LAT,Williams,17,18,0,51,Retired
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Fernando Alonso,ALO,Alpine F1 Team,9,19,0,32,Brakes
+2021,1,Bahrain Grand Prix,Bahrain International Circuit,Nikita Mazepin,MAZ,Haas F1 Team,19,20,0,0,Accident
