@@ -1,21 +1,441 @@
-season,round,race_name,circuit_name,driver,driver_code,constructor,grid,position,points,laps,status
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Lewis Hamilton,HAM,Mercedes,2,1,25,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Max Verstappen,VER,Red Bull,1,2,18,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Valtteri Bottas,BOT,Mercedes,3,3,16,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Lando Norris,NOR,McLaren,7,4,12,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Sergio Pérez,PER,Red Bull,0,5,10,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Charles Leclerc,LEC,Ferrari,4,6,8,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Daniel Ricciardo,RIC,McLaren,6,7,6,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Carlos Sainz,SAI,Ferrari,8,8,4,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Yuki Tsunoda,TSU,AlphaTauri,13,9,2,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Lance Stroll,STR,Aston Martin,10,10,1,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Kimi Räikkönen,RAI,Alfa Romeo,14,11,0,56,Finished
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Antonio Giovinazzi,GIO,Alfa Romeo,12,12,0,55,+1 Lap
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Esteban Ocon,OCO,Alpine F1 Team,16,13,0,55,+1 Lap
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,George Russell,RUS,Williams,15,14,0,55,+1 Lap
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Sebastian Vettel,VET,Aston Martin,20,15,0,55,+1 Lap
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Mick Schumacher,MSC,Haas F1 Team,18,16,0,55,+1 Lap
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Pierre Gasly,GAS,AlphaTauri,5,17,0,52,Retired
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Nicholas Latifi,LAT,Williams,17,18,0,51,Retired
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Fernando Alonso,ALO,Alpine F1 Team,9,19,0,32,Brakes
-2021,1,Bahrain Grand Prix,Bahrain International Circuit,Nikita Mazepin,MAZ,Haas F1 Team,19,20,0,0,Accident
+season,round,race_name,race_date,circuit_name,driver,driver_code,constructor,grid,position,position_text,points,laps,status
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Lewis Hamilton,HAM,Mercedes,2,1,1,25.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Max Verstappen,VER,Red Bull,1,2,2,18.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Valtteri Bottas,BOT,Mercedes,3,3,3,16.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Lando Norris,NOR,McLaren,7,4,4,12.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Sergio Pérez,PER,Red Bull,0,5,5,10.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Charles Leclerc,LEC,Ferrari,4,6,6,8.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Daniel Ricciardo,RIC,McLaren,6,7,7,6.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Carlos Sainz,SAI,Ferrari,8,8,8,4.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Yuki Tsunoda,TSU,AlphaTauri,13,9,9,2.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Lance Stroll,STR,Aston Martin,10,10,10,1.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Kimi Räikkönen,RAI,Alfa Romeo,14,11,11,0.0,56,Finished
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Antonio Giovinazzi,GIO,Alfa Romeo,12,12,12,0.0,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Esteban Ocon,OCO,Alpine F1 Team,16,13,13,0.0,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,George Russell,RUS,Williams,15,14,14,0.0,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Sebastian Vettel,VET,Aston Martin,20,15,15,0.0,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Mick Schumacher,MSC,Haas F1 Team,18,16,16,0.0,55,+1 Lap
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Pierre Gasly,GAS,AlphaTauri,5,17,17,0.0,52,Retired
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Nicholas Latifi,LAT,Williams,17,18,18,0.0,51,Retired
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Fernando Alonso,ALO,Alpine F1 Team,9,19,R,0.0,32,Brakes
+2021,1,Bahrain Grand Prix,2021-03-28,Bahrain International Circuit,Nikita Mazepin,MAZ,Haas F1 Team,19,20,R,0.0,0,Accident
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Max Verstappen,VER,Red Bull,3,1,1,25.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Lewis Hamilton,HAM,Mercedes,1,2,2,19.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Lando Norris,NOR,McLaren,7,3,3,15.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Charles Leclerc,LEC,Ferrari,4,4,4,12.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Carlos Sainz,SAI,Ferrari,11,5,5,10.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Daniel Ricciardo,RIC,McLaren,6,6,6,8.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Pierre Gasly,GAS,AlphaTauri,5,7,7,6.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Lance Stroll,STR,Aston Martin,10,8,8,4.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Esteban Ocon,OCO,Alpine F1 Team,9,9,9,2.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Fernando Alonso,ALO,Alpine F1 Team,15,10,10,1.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Sergio Pérez,PER,Red Bull,2,11,11,0.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Yuki Tsunoda,TSU,AlphaTauri,20,12,12,0.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Kimi Räikkönen,RAI,Alfa Romeo,16,13,13,0.0,63,Finished
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Antonio Giovinazzi,GIO,Alfa Romeo,17,14,14,0.0,62,+1 Lap
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Sebastian Vettel,VET,Aston Martin,0,15,15,0.0,61,Gearbox
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Mick Schumacher,MSC,Haas F1 Team,18,16,16,0.0,61,+2 Laps
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Nikita Mazepin,MAZ,Haas F1 Team,19,17,17,0.0,61,+2 Laps
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Valtteri Bottas,BOT,Mercedes,8,18,R,0.0,30,Collision
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,George Russell,RUS,Williams,12,19,R,0.0,30,Collision
+2021,2,Emilia Romagna Grand Prix,2021-04-18,Autodromo Enzo e Dino Ferrari,Nicholas Latifi,LAT,Williams,14,20,R,0.0,0,Collision
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Lewis Hamilton,HAM,Mercedes,2,1,1,25.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Max Verstappen,VER,Red Bull,3,2,2,18.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Valtteri Bottas,BOT,Mercedes,1,3,3,16.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Sergio Pérez,PER,Red Bull,4,4,4,12.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Lando Norris,NOR,McLaren,7,5,5,10.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Charles Leclerc,LEC,Ferrari,8,6,6,8.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Esteban Ocon,OCO,Alpine F1 Team,6,7,7,6.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Fernando Alonso,ALO,Alpine F1 Team,13,8,8,4.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Daniel Ricciardo,RIC,McLaren,16,9,9,2.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Pierre Gasly,GAS,AlphaTauri,9,10,10,1.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Carlos Sainz,SAI,Ferrari,5,11,11,0.0,66,Finished
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Antonio Giovinazzi,GIO,Alfa Romeo,12,12,12,0.0,65,+1 Lap
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Sebastian Vettel,VET,Aston Martin,10,13,13,0.0,65,+1 Lap
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Lance Stroll,STR,Aston Martin,17,14,14,0.0,65,+1 Lap
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Yuki Tsunoda,TSU,AlphaTauri,14,15,15,0.0,65,+1 Lap
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,George Russell,RUS,Williams,11,16,16,0.0,65,+1 Lap
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Mick Schumacher,MSC,Haas F1 Team,19,17,17,0.0,64,+2 Laps
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Nicholas Latifi,LAT,Williams,18,18,18,0.0,64,+2 Laps
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Nikita Mazepin,MAZ,Haas F1 Team,20,19,19,0.0,64,+2 Laps
+2021,3,Portuguese Grand Prix,2021-05-02,Autódromo Internacional do Algarve,Kimi Räikkönen,RAI,Alfa Romeo,15,20,R,0.0,1,Collision damage
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Lewis Hamilton,HAM,Mercedes,1,1,1,25.0,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Max Verstappen,VER,Red Bull,2,2,2,19.0,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Valtteri Bottas,BOT,Mercedes,3,3,3,15.0,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Charles Leclerc,LEC,Ferrari,4,4,4,12.0,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Sergio Pérez,PER,Red Bull,8,5,5,10.0,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Daniel Ricciardo,RIC,McLaren,7,6,6,8.0,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Carlos Sainz,SAI,Ferrari,6,7,7,6.0,66,Finished
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Lando Norris,NOR,McLaren,9,8,8,4.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Esteban Ocon,OCO,Alpine F1 Team,5,9,9,2.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Pierre Gasly,GAS,AlphaTauri,12,10,10,1.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Lance Stroll,STR,Aston Martin,11,11,11,0.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Kimi Räikkönen,RAI,Alfa Romeo,17,12,12,0.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Sebastian Vettel,VET,Aston Martin,13,13,13,0.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,George Russell,RUS,Williams,15,14,14,0.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Antonio Giovinazzi,GIO,Alfa Romeo,14,15,15,0.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Nicholas Latifi,LAT,Williams,19,16,16,0.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Fernando Alonso,ALO,Alpine F1 Team,10,17,17,0.0,65,+1 Lap
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Mick Schumacher,MSC,Haas F1 Team,18,18,18,0.0,64,+2 Laps
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Nikita Mazepin,MAZ,Haas F1 Team,20,19,19,0.0,64,+2 Laps
+2021,4,Spanish Grand Prix,2021-05-09,Circuit de Barcelona-Catalunya,Yuki Tsunoda,TSU,AlphaTauri,16,20,R,0.0,6,Electrical
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Max Verstappen,VER,Red Bull,2,1,1,25.0,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Carlos Sainz,SAI,Ferrari,4,2,2,18.0,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Lando Norris,NOR,McLaren,5,3,3,15.0,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Sergio Pérez,PER,Red Bull,9,4,4,12.0,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Sebastian Vettel,VET,Aston Martin,8,5,5,10.0,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Pierre Gasly,GAS,AlphaTauri,6,6,6,8.0,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Lewis Hamilton,HAM,Mercedes,7,7,7,7.0,78,Finished
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Lance Stroll,STR,Aston Martin,13,8,8,4.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Esteban Ocon,OCO,Alpine F1 Team,11,9,9,2.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Antonio Giovinazzi,GIO,Alfa Romeo,10,10,10,1.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Kimi Räikkönen,RAI,Alfa Romeo,14,11,11,0.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Daniel Ricciardo,RIC,McLaren,12,12,12,0.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Fernando Alonso,ALO,Alpine F1 Team,17,13,13,0.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,George Russell,RUS,Williams,15,14,14,0.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Nicholas Latifi,LAT,Williams,18,15,15,0.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Yuki Tsunoda,TSU,AlphaTauri,16,16,16,0.0,77,+1 Lap
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Nikita Mazepin,MAZ,Haas F1 Team,19,17,17,0.0,75,+3 Laps
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Mick Schumacher,MSC,Haas F1 Team,20,18,18,0.0,75,+3 Laps
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Valtteri Bottas,BOT,Mercedes,3,19,R,0.0,29,Wheel nut
+2021,5,Monaco Grand Prix,2021-05-23,Circuit de Monaco,Charles Leclerc,LEC,Ferrari,1,20,W,0.0,0,Driveshaft
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Sergio Pérez,PER,Red Bull,6,1,1,25.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Sebastian Vettel,VET,Aston Martin,11,2,2,18.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Pierre Gasly,GAS,AlphaTauri,4,3,3,15.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Charles Leclerc,LEC,Ferrari,1,4,4,12.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Lando Norris,NOR,McLaren,9,5,5,10.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Fernando Alonso,ALO,Alpine F1 Team,8,6,6,8.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Yuki Tsunoda,TSU,AlphaTauri,7,7,7,6.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Carlos Sainz,SAI,Ferrari,5,8,8,4.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Daniel Ricciardo,RIC,McLaren,13,9,9,2.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Kimi Räikkönen,RAI,Alfa Romeo,14,10,10,1.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Antonio Giovinazzi,GIO,Alfa Romeo,20,11,11,0.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Valtteri Bottas,BOT,Mercedes,10,12,12,0.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Mick Schumacher,MSC,Haas F1 Team,17,13,13,0.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Nikita Mazepin,MAZ,Haas F1 Team,18,14,14,0.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Lewis Hamilton,HAM,Mercedes,2,15,15,0.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Nicholas Latifi,LAT,Williams,16,16,16,0.0,51,Finished
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,George Russell,RUS,Williams,15,17,R,0.0,48,Gearbox
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Max Verstappen,VER,Red Bull,3,18,R,0.0,45,Accident
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Lance Stroll,STR,Aston Martin,19,19,R,0.0,29,Accident
+2021,6,Azerbaijan Grand Prix,2021-06-06,Baku City Circuit,Esteban Ocon,OCO,Alpine F1 Team,12,20,R,0.0,3,Turbo
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Max Verstappen,VER,Red Bull,1,1,1,26.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Lewis Hamilton,HAM,Mercedes,2,2,2,18.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Sergio Pérez,PER,Red Bull,4,3,3,15.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Valtteri Bottas,BOT,Mercedes,3,4,4,12.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Lando Norris,NOR,McLaren,8,5,5,10.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Daniel Ricciardo,RIC,McLaren,10,6,6,8.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Pierre Gasly,GAS,AlphaTauri,6,7,7,6.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Fernando Alonso,ALO,Alpine F1 Team,9,8,8,4.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Sebastian Vettel,VET,Aston Martin,12,9,9,2.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Lance Stroll,STR,Aston Martin,19,10,10,1.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Carlos Sainz,SAI,Ferrari,5,11,11,0.0,53,Finished
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,George Russell,RUS,Williams,14,12,12,0.0,52,+1 Lap
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Yuki Tsunoda,TSU,AlphaTauri,0,13,13,0.0,52,+1 Lap
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Esteban Ocon,OCO,Alpine F1 Team,11,14,14,0.0,52,+1 Lap
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Antonio Giovinazzi,GIO,Alfa Romeo,13,15,15,0.0,52,+1 Lap
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Charles Leclerc,LEC,Ferrari,7,16,16,0.0,52,+1 Lap
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Kimi Räikkönen,RAI,Alfa Romeo,17,17,17,0.0,52,+1 Lap
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Nicholas Latifi,LAT,Williams,16,18,18,0.0,52,+1 Lap
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Mick Schumacher,MSC,Haas F1 Team,15,19,19,0.0,52,+1 Lap
+2021,7,French Grand Prix,2021-06-20,Circuit Paul Ricard,Nikita Mazepin,MAZ,Haas F1 Team,18,20,20,0.0,52,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Max Verstappen,VER,Red Bull,1,1,1,25.0,71,Finished
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Lewis Hamilton,HAM,Mercedes,2,2,2,19.0,71,Finished
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Valtteri Bottas,BOT,Mercedes,5,3,3,15.0,71,Finished
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Sergio Pérez,PER,Red Bull,4,4,4,12.0,71,Finished
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Lando Norris,NOR,McLaren,3,5,5,10.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Carlos Sainz,SAI,Ferrari,12,6,6,8.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Charles Leclerc,LEC,Ferrari,7,7,7,6.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Lance Stroll,STR,Aston Martin,9,8,8,4.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Fernando Alonso,ALO,Alpine F1 Team,8,9,9,2.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Yuki Tsunoda,TSU,AlphaTauri,11,10,10,1.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Kimi Räikkönen,RAI,Alfa Romeo,18,11,11,0.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Sebastian Vettel,VET,Aston Martin,14,12,12,0.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Daniel Ricciardo,RIC,McLaren,13,13,13,0.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Esteban Ocon,OCO,Alpine F1 Team,17,14,14,0.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Antonio Giovinazzi,GIO,Alfa Romeo,15,15,15,0.0,70,+1 Lap
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Mick Schumacher,MSC,Haas F1 Team,19,16,16,0.0,69,+2 Laps
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Nicholas Latifi,LAT,Williams,16,17,17,0.0,68,+3 Laps
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Nikita Mazepin,MAZ,Haas F1 Team,20,18,18,0.0,68,+3 Laps
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,George Russell,RUS,Williams,10,19,R,0.0,36,Engine
+2021,8,Styrian Grand Prix,2021-06-27,Red Bull Ring,Pierre Gasly,GAS,AlphaTauri,6,20,R,0.0,1,Collision
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Max Verstappen,VER,Red Bull,1,1,1,26.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Valtteri Bottas,BOT,Mercedes,5,2,2,18.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Lando Norris,NOR,McLaren,2,3,3,15.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Lewis Hamilton,HAM,Mercedes,4,4,4,12.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Carlos Sainz,SAI,Ferrari,10,5,5,10.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Sergio Pérez,PER,Red Bull,3,6,6,8.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Daniel Ricciardo,RIC,McLaren,13,7,7,6.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Charles Leclerc,LEC,Ferrari,12,8,8,4.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Pierre Gasly,GAS,AlphaTauri,6,9,9,2.0,71,Finished
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Fernando Alonso,ALO,Alpine F1 Team,14,10,10,1.0,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,George Russell,RUS,Williams,8,11,11,0.0,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Yuki Tsunoda,TSU,AlphaTauri,7,12,12,0.0,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Lance Stroll,STR,Aston Martin,9,13,13,0.0,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Antonio Giovinazzi,GIO,Alfa Romeo,15,14,14,0.0,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Kimi Räikkönen,RAI,Alfa Romeo,16,15,15,0.0,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Nicholas Latifi,LAT,Williams,18,16,16,0.0,70,+1 Lap
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Sebastian Vettel,VET,Aston Martin,11,17,17,0.0,69,Collision
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Mick Schumacher,MSC,Haas F1 Team,19,18,18,0.0,69,+2 Laps
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Nikita Mazepin,MAZ,Haas F1 Team,20,19,19,0.0,69,+2 Laps
+2021,9,Austrian Grand Prix,2021-07-04,Red Bull Ring,Esteban Ocon,OCO,Alpine F1 Team,17,20,R,0.0,0,Collision
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Lewis Hamilton,HAM,Mercedes,2,1,1,25.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Charles Leclerc,LEC,Ferrari,4,2,2,18.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Valtteri Bottas,BOT,Mercedes,3,3,3,15.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Lando Norris,NOR,McLaren,5,4,4,12.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Daniel Ricciardo,RIC,McLaren,6,5,5,10.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Carlos Sainz,SAI,Ferrari,10,6,6,8.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Fernando Alonso,ALO,Alpine F1 Team,7,7,7,6.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Lance Stroll,STR,Aston Martin,14,8,8,4.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Esteban Ocon,OCO,Alpine F1 Team,9,9,9,2.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Yuki Tsunoda,TSU,AlphaTauri,16,10,10,1.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Pierre Gasly,GAS,AlphaTauri,11,11,11,0.0,52,Finished
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,George Russell,RUS,Williams,12,12,12,0.0,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Antonio Giovinazzi,GIO,Alfa Romeo,15,13,13,0.0,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Nicholas Latifi,LAT,Williams,17,14,14,0.0,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Kimi Räikkönen,RAI,Alfa Romeo,13,15,15,0.0,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Sergio Pérez,PER,Red Bull,0,16,16,0.0,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Nikita Mazepin,MAZ,Haas F1 Team,19,17,17,0.0,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Mick Schumacher,MSC,Haas F1 Team,18,18,18,0.0,51,+1 Lap
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Sebastian Vettel,VET,Aston Martin,8,19,R,0.0,40,Retired
+2021,10,British Grand Prix,2021-07-18,Silverstone Circuit,Max Verstappen,VER,Red Bull,1,20,R,0.0,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Esteban Ocon,OCO,Alpine F1 Team,8,1,1,25.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Lewis Hamilton,HAM,Mercedes,1,2,2,18.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Carlos Sainz,SAI,Ferrari,15,3,3,15.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Fernando Alonso,ALO,Alpine F1 Team,9,4,4,12.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Pierre Gasly,GAS,AlphaTauri,5,5,5,11.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Yuki Tsunoda,TSU,AlphaTauri,16,6,6,8.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Nicholas Latifi,LAT,Williams,18,7,7,6.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,George Russell,RUS,Williams,17,8,8,4.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Max Verstappen,VER,Red Bull,3,9,9,2.0,70,Finished
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Kimi Räikkönen,RAI,Alfa Romeo,13,10,10,1.0,69,+1 Lap
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Daniel Ricciardo,RIC,McLaren,11,11,11,0.0,69,+1 Lap
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Mick Schumacher,MSC,Haas F1 Team,20,12,12,0.0,69,+1 Lap
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Antonio Giovinazzi,GIO,Alfa Romeo,0,13,13,0.0,69,+1 Lap
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Nikita Mazepin,MAZ,Haas F1 Team,19,14,R,0.0,3,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Lando Norris,NOR,McLaren,6,15,R,0.0,2,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Valtteri Bottas,BOT,Mercedes,2,16,R,0.0,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Sergio Pérez,PER,Red Bull,4,17,R,0.0,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Charles Leclerc,LEC,Ferrari,7,18,R,0.0,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Lance Stroll,STR,Aston Martin,12,19,R,0.0,0,Collision
+2021,11,Hungarian Grand Prix,2021-08-01,Hungaroring,Sebastian Vettel,VET,Aston Martin,10,20,D,0.0,70,Disqualified
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Max Verstappen,VER,Red Bull,1,1,1,12.5,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,George Russell,RUS,Williams,2,2,2,9.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Lewis Hamilton,HAM,Mercedes,3,3,3,7.5,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Daniel Ricciardo,RIC,McLaren,4,4,4,6.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Sebastian Vettel,VET,Aston Martin,5,5,5,5.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Pierre Gasly,GAS,AlphaTauri,6,6,6,4.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Esteban Ocon,OCO,Alpine F1 Team,8,7,7,3.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Charles Leclerc,LEC,Ferrari,9,8,8,2.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Nicholas Latifi,LAT,Williams,10,9,9,1.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Carlos Sainz,SAI,Ferrari,11,10,10,0.5,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Fernando Alonso,ALO,Alpine F1 Team,12,11,11,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Valtteri Bottas,BOT,Mercedes,13,12,12,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Antonio Giovinazzi,GIO,Alfa Romeo,14,13,13,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Lando Norris,NOR,McLaren,15,14,14,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Yuki Tsunoda,TSU,AlphaTauri,16,15,15,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Mick Schumacher,MSC,Haas F1 Team,17,16,16,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Nikita Mazepin,MAZ,Haas F1 Team,18,17,17,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Kimi Räikkönen,RAI,Alfa Romeo,0,18,18,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Sergio Pérez,PER,Red Bull,0,19,19,0.0,1,Finished
+2021,12,Belgian Grand Prix,2021-08-29,Circuit de Spa-Francorchamps,Lance Stroll,STR,Aston Martin,19,20,20,0.0,1,Finished
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Max Verstappen,VER,Red Bull,1,1,1,25.0,72,Finished
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Lewis Hamilton,HAM,Mercedes,2,2,2,19.0,72,Finished
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Valtteri Bottas,BOT,Mercedes,3,3,3,15.0,72,Finished
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Pierre Gasly,GAS,AlphaTauri,4,4,4,12.0,71,+1 Lap
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Charles Leclerc,LEC,Ferrari,5,5,5,10.0,71,+1 Lap
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Fernando Alonso,ALO,Alpine F1 Team,9,6,6,8.0,71,+1 Lap
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Carlos Sainz,SAI,Ferrari,6,7,7,6.0,71,+1 Lap
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Sergio Pérez,PER,Red Bull,0,8,8,4.0,71,+1 Lap
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Esteban Ocon,OCO,Alpine F1 Team,8,9,9,2.0,71,+1 Lap
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Lando Norris,NOR,McLaren,13,10,10,1.0,71,+1 Lap
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Daniel Ricciardo,RIC,McLaren,10,11,11,0.0,71,+1 Lap
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Lance Stroll,STR,Aston Martin,12,12,12,0.0,70,+2 Laps
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Sebastian Vettel,VET,Aston Martin,15,13,13,0.0,70,+2 Laps
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Antonio Giovinazzi,GIO,Alfa Romeo,7,14,14,0.0,70,+2 Laps
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Robert Kubica,KUB,Alfa Romeo,16,15,15,0.0,70,+2 Laps
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Nicholas Latifi,LAT,Williams,0,16,16,0.0,70,+2 Laps
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,George Russell,RUS,Williams,11,17,17,0.0,69,Gearbox
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Mick Schumacher,MSC,Haas F1 Team,17,18,18,0.0,69,+3 Laps
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Yuki Tsunoda,TSU,AlphaTauri,14,19,R,0.0,48,Power Unit
+2021,13,Dutch Grand Prix,2021-09-05,Circuit Park Zandvoort,Nikita Mazepin,MAZ,Haas F1 Team,18,20,R,0.0,41,Hydraulics
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Daniel Ricciardo,RIC,McLaren,2,1,1,26.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Lando Norris,NOR,McLaren,3,2,2,18.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Valtteri Bottas,BOT,Mercedes,19,3,3,15.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Charles Leclerc,LEC,Ferrari,5,4,4,12.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Sergio Pérez,PER,Red Bull,8,5,5,10.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Carlos Sainz,SAI,Ferrari,6,6,6,8.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Lance Stroll,STR,Aston Martin,9,7,7,6.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Fernando Alonso,ALO,Alpine F1 Team,10,8,8,4.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,George Russell,RUS,Williams,14,9,9,2.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Esteban Ocon,OCO,Alpine F1 Team,12,10,10,1.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Nicholas Latifi,LAT,Williams,13,11,11,0.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Sebastian Vettel,VET,Aston Martin,11,12,12,0.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Antonio Giovinazzi,GIO,Alfa Romeo,7,13,13,0.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Robert Kubica,KUB,Alfa Romeo,17,14,14,0.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Mick Schumacher,MSC,Haas F1 Team,18,15,15,0.0,53,Finished
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Nikita Mazepin,MAZ,Haas F1 Team,16,16,R,0.0,41,Power Unit
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Lewis Hamilton,HAM,Mercedes,4,17,R,0.0,25,Collision
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Max Verstappen,VER,Red Bull,1,18,R,0.0,25,Collision
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Pierre Gasly,GAS,AlphaTauri,0,19,R,0.0,3,Suspension
+2021,14,Italian Grand Prix,2021-09-12,Autodromo Nazionale di Monza,Yuki Tsunoda,TSU,AlphaTauri,0,20,W,0.0,0,Brakes
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Lewis Hamilton,HAM,Mercedes,4,1,1,25.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Max Verstappen,VER,Red Bull,20,2,2,18.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Carlos Sainz,SAI,Ferrari,2,3,3,15.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Daniel Ricciardo,RIC,McLaren,5,4,4,12.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Valtteri Bottas,BOT,Mercedes,16,5,5,10.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Fernando Alonso,ALO,Alpine F1 Team,6,6,6,8.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Lando Norris,NOR,McLaren,1,7,7,7.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Kimi Räikkönen,RAI,Alfa Romeo,13,8,8,4.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Sergio Pérez,PER,Red Bull,8,9,9,2.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,George Russell,RUS,Williams,3,10,10,1.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Lance Stroll,STR,Aston Martin,7,11,11,0.0,53,Finished
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Sebastian Vettel,VET,Aston Martin,10,12,12,0.0,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Pierre Gasly,GAS,AlphaTauri,11,13,13,0.0,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Esteban Ocon,OCO,Alpine F1 Team,9,14,14,0.0,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Charles Leclerc,LEC,Ferrari,19,15,15,0.0,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Antonio Giovinazzi,GIO,Alfa Romeo,17,16,16,0.0,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Yuki Tsunoda,TSU,AlphaTauri,12,17,17,0.0,52,+1 Lap
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Nikita Mazepin,MAZ,Haas F1 Team,15,18,18,0.0,51,+2 Laps
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Nicholas Latifi,LAT,Williams,18,19,19,0.0,47,Accident
+2021,15,Russian Grand Prix,2021-09-26,Sochi Autodrom,Mick Schumacher,MSC,Haas F1 Team,14,20,R,0.0,32,Oil leak
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Valtteri Bottas,BOT,Mercedes,1,1,1,26.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Max Verstappen,VER,Red Bull,2,2,2,18.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Sergio Pérez,PER,Red Bull,6,3,3,15.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Charles Leclerc,LEC,Ferrari,3,4,4,12.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Lewis Hamilton,HAM,Mercedes,11,5,5,10.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Pierre Gasly,GAS,AlphaTauri,4,6,6,8.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Lando Norris,NOR,McLaren,7,7,7,6.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Carlos Sainz,SAI,Ferrari,19,8,8,4.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Lance Stroll,STR,Aston Martin,8,9,9,2.0,58,Finished
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Esteban Ocon,OCO,Alpine F1 Team,12,10,10,1.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Antonio Giovinazzi,GIO,Alfa Romeo,16,11,11,0.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Kimi Räikkönen,RAI,Alfa Romeo,17,12,12,0.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Daniel Ricciardo,RIC,McLaren,20,13,13,0.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Yuki Tsunoda,TSU,AlphaTauri,9,14,14,0.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,George Russell,RUS,Williams,13,15,15,0.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Fernando Alonso,ALO,Alpine F1 Team,5,16,16,0.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Nicholas Latifi,LAT,Williams,15,17,17,0.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Sebastian Vettel,VET,Aston Martin,10,18,18,0.0,57,+1 Lap
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Mick Schumacher,MSC,Haas F1 Team,14,19,19,0.0,56,+2 Laps
+2021,16,Turkish Grand Prix,2021-10-10,Istanbul Park,Nikita Mazepin,MAZ,Haas F1 Team,18,20,20,0.0,56,+2 Laps
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Max Verstappen,VER,Red Bull,1,1,1,25.0,56,Finished
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Lewis Hamilton,HAM,Mercedes,2,2,2,19.0,56,Finished
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Sergio Pérez,PER,Red Bull,3,3,3,15.0,56,Finished
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Charles Leclerc,LEC,Ferrari,4,4,4,12.0,56,Finished
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Daniel Ricciardo,RIC,McLaren,6,5,5,10.0,56,Finished
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Valtteri Bottas,BOT,Mercedes,9,6,6,8.0,56,Finished
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Carlos Sainz,SAI,Ferrari,5,7,7,6.0,56,Finished
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Lando Norris,NOR,McLaren,7,8,8,4.0,56,Finished
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Yuki Tsunoda,TSU,AlphaTauri,10,9,9,2.0,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Sebastian Vettel,VET,Aston Martin,18,10,10,1.0,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Antonio Giovinazzi,GIO,Alfa Romeo,12,11,11,0.0,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Lance Stroll,STR,Aston Martin,13,12,12,0.0,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Kimi Räikkönen,RAI,Alfa Romeo,15,13,13,0.0,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,George Russell,RUS,Williams,20,14,14,0.0,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Nicholas Latifi,LAT,Williams,14,15,15,0.0,55,+1 Lap
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Mick Schumacher,MSC,Haas F1 Team,16,16,16,0.0,54,+2 Laps
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Nikita Mazepin,MAZ,Haas F1 Team,17,17,17,0.0,54,+2 Laps
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Fernando Alonso,ALO,Alpine F1 Team,19,18,R,0.0,49,Rear wing
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Esteban Ocon,OCO,Alpine F1 Team,11,19,R,0.0,40,Mechanical
+2021,17,United States Grand Prix,2021-10-24,Circuit of the Americas,Pierre Gasly,GAS,AlphaTauri,8,20,R,0.0,14,Suspension
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Max Verstappen,VER,Red Bull,3,1,1,25.0,71,Finished
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Lewis Hamilton,HAM,Mercedes,2,2,2,18.0,71,Finished
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Sergio Pérez,PER,Red Bull,4,3,3,15.0,71,Finished
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Pierre Gasly,GAS,AlphaTauri,5,4,4,12.0,71,Finished
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Charles Leclerc,LEC,Ferrari,8,5,5,10.0,71,Finished
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Carlos Sainz,SAI,Ferrari,6,6,6,8.0,70,+1 Lap
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Sebastian Vettel,VET,Aston Martin,9,7,7,6.0,70,+1 Lap
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Kimi Räikkönen,RAI,Alfa Romeo,10,8,8,4.0,70,+1 Lap
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Fernando Alonso,ALO,Alpine F1 Team,12,9,9,2.0,70,+1 Lap
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Lando Norris,NOR,McLaren,18,10,10,1.0,70,+1 Lap
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Antonio Giovinazzi,GIO,Alfa Romeo,11,11,11,0.0,70,+1 Lap
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Daniel Ricciardo,RIC,McLaren,7,12,12,0.0,70,+1 Lap
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Esteban Ocon,OCO,Alpine F1 Team,19,13,13,0.0,70,+1 Lap
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Lance Stroll,STR,Aston Martin,20,14,14,0.0,69,+2 Laps
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Valtteri Bottas,BOT,Mercedes,1,15,15,0.0,69,+2 Laps
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,George Russell,RUS,Williams,16,16,16,0.0,69,+2 Laps
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Nicholas Latifi,LAT,Williams,13,17,17,0.0,69,+2 Laps
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Nikita Mazepin,MAZ,Haas F1 Team,15,18,18,0.0,68,+3 Laps
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Mick Schumacher,MSC,Haas F1 Team,14,19,R,0.0,0,Collision
+2021,18,Mexico City Grand Prix,2021-11-07,Autódromo Hermanos Rodríguez,Yuki Tsunoda,TSU,AlphaTauri,17,20,R,0.0,0,Collision
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Lewis Hamilton,HAM,Mercedes,10,1,1,25.0,71,Finished
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Max Verstappen,VER,Red Bull,2,2,2,18.0,71,Finished
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Valtteri Bottas,BOT,Mercedes,1,3,3,15.0,71,Finished
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Sergio Pérez,PER,Red Bull,4,4,4,13.0,71,Finished
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Charles Leclerc,LEC,Ferrari,6,5,5,10.0,71,Finished
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Carlos Sainz,SAI,Ferrari,3,6,6,8.0,71,Finished
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Pierre Gasly,GAS,AlphaTauri,7,7,7,6.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Esteban Ocon,OCO,Alpine F1 Team,8,8,8,4.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Fernando Alonso,ALO,Alpine F1 Team,12,9,9,2.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Lando Norris,NOR,McLaren,5,10,10,1.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Sebastian Vettel,VET,Aston Martin,9,11,11,0.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Kimi Räikkönen,RAI,Alfa Romeo,0,12,12,0.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,George Russell,RUS,Williams,17,13,13,0.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Antonio Giovinazzi,GIO,Alfa Romeo,13,14,14,0.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Yuki Tsunoda,TSU,AlphaTauri,15,15,15,0.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Nicholas Latifi,LAT,Williams,16,16,16,0.0,70,+1 Lap
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Nikita Mazepin,MAZ,Haas F1 Team,19,17,17,0.0,69,+2 Laps
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Mick Schumacher,MSC,Haas F1 Team,18,18,18,0.0,69,+2 Laps
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Daniel Ricciardo,RIC,McLaren,11,19,R,0.0,49,Power loss
+2021,19,São Paulo Grand Prix,2021-11-14,Autódromo José Carlos Pace,Lance Stroll,STR,Aston Martin,14,20,R,0.0,47,Collision damage
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Lewis Hamilton,HAM,Mercedes,1,1,1,25.0,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Max Verstappen,VER,Red Bull,7,2,2,19.0,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Fernando Alonso,ALO,Alpine F1 Team,3,3,3,15.0,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Sergio Pérez,PER,Red Bull,11,4,4,12.0,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Esteban Ocon,OCO,Alpine F1 Team,9,5,5,10.0,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Lance Stroll,STR,Aston Martin,12,6,6,8.0,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Carlos Sainz,SAI,Ferrari,5,7,7,6.0,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Charles Leclerc,LEC,Ferrari,13,8,8,4.0,57,Finished
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Lando Norris,NOR,McLaren,4,9,9,2.0,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Sebastian Vettel,VET,Aston Martin,10,10,10,1.0,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Pierre Gasly,GAS,AlphaTauri,2,11,11,0.0,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Daniel Ricciardo,RIC,McLaren,14,12,12,0.0,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Yuki Tsunoda,TSU,AlphaTauri,8,13,13,0.0,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Kimi Räikkönen,RAI,Alfa Romeo,16,14,14,0.0,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Antonio Giovinazzi,GIO,Alfa Romeo,18,15,15,0.0,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Mick Schumacher,MSC,Haas F1 Team,19,16,16,0.0,56,+1 Lap
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,George Russell,RUS,Williams,15,17,17,0.0,55,+2 Laps
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Nikita Mazepin,MAZ,Haas F1 Team,20,18,18,0.0,55,+2 Laps
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Nicholas Latifi,LAT,Williams,17,19,R,0.0,50,Puncture
+2021,20,Qatar Grand Prix,2021-11-21,Lusail International Circuit,Valtteri Bottas,BOT,Mercedes,6,20,R,0.0,48,Damage
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Lewis Hamilton,HAM,Mercedes,1,1,1,26.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Max Verstappen,VER,Red Bull,3,2,2,18.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Valtteri Bottas,BOT,Mercedes,2,3,3,15.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Esteban Ocon,OCO,Alpine F1 Team,9,4,4,12.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Daniel Ricciardo,RIC,McLaren,11,5,5,10.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Pierre Gasly,GAS,AlphaTauri,6,6,6,8.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Charles Leclerc,LEC,Ferrari,4,7,7,6.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Carlos Sainz,SAI,Ferrari,15,8,8,4.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Antonio Giovinazzi,GIO,Alfa Romeo,10,9,9,2.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Lando Norris,NOR,McLaren,7,10,10,1.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Lance Stroll,STR,Aston Martin,18,11,11,0.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Nicholas Latifi,LAT,Williams,16,12,12,0.0,50,Finished
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Fernando Alonso,ALO,Alpine F1 Team,13,13,13,0.0,49,+1 Lap
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Yuki Tsunoda,TSU,AlphaTauri,8,14,14,0.0,49,+1 Lap
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Kimi Räikkönen,RAI,Alfa Romeo,12,15,15,0.0,49,+1 Lap
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Sebastian Vettel,VET,Aston Martin,17,16,R,0.0,44,Collision damage
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Sergio Pérez,PER,Red Bull,5,17,R,0.0,14,Collision
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Nikita Mazepin,MAZ,Haas F1 Team,20,18,R,0.0,14,Collision
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,George Russell,RUS,Williams,14,19,R,0.0,14,Collision
+2021,21,Saudi Arabian Grand Prix,2021-12-05,Jeddah Corniche Circuit,Mick Schumacher,MSC,Haas F1 Team,19,20,R,0.0,8,Accident
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Max Verstappen,VER,Red Bull,1,1,1,26.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Lewis Hamilton,HAM,Mercedes,2,2,2,18.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Carlos Sainz,SAI,Ferrari,5,3,3,15.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Yuki Tsunoda,TSU,AlphaTauri,8,4,4,12.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Pierre Gasly,GAS,AlphaTauri,12,5,5,10.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Valtteri Bottas,BOT,Mercedes,6,6,6,8.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Lando Norris,NOR,McLaren,3,7,7,6.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Fernando Alonso,ALO,Alpine F1 Team,11,8,8,4.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Esteban Ocon,OCO,Alpine F1 Team,9,9,9,2.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Charles Leclerc,LEC,Ferrari,7,10,10,1.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Sebastian Vettel,VET,Aston Martin,15,11,11,0.0,58,Finished
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Daniel Ricciardo,RIC,McLaren,10,12,12,0.0,57,+1 Lap
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Lance Stroll,STR,Aston Martin,13,13,13,0.0,57,+1 Lap
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Mick Schumacher,MSC,Haas F1 Team,19,14,14,0.0,57,+1 Lap
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Sergio Pérez,PER,Red Bull,4,15,15,0.0,55,Engine
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Nicholas Latifi,LAT,Williams,16,16,R,0.0,50,Accident
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Antonio Giovinazzi,GIO,Alfa Romeo,14,17,R,0.0,33,Gearbox
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,George Russell,RUS,Williams,17,18,R,0.0,26,Gearbox
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Kimi Räikkönen,RAI,Alfa Romeo,18,19,R,0.0,25,Brakes
+2021,22,Abu Dhabi Grand Prix,2021-12-12,Yas Marina Circuit,Nikita Mazepin,MAZ,Haas F1 Team,20,20,W,0.0,0,Illness
