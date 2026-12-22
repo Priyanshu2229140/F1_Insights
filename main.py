@@ -58,13 +58,20 @@
 # print(session.name)
 # print("\nAvailable info:")
 # print(session.drivers)
+
 from pathlib import Path
+
+from src.data_collection.fastf1_loader import load_race_session
+
 from src.data_processing.lap_analysis import (
     extract_lap_data,
     calculate_driver_pace
 )
-from src.data_collection.fastf1_loader import load_race_session
-from src.data_processing.lap_analysis import extract_lap_data
+
+from src.analytics.pace_analysis import (
+    plot_driver_pace,
+    plot_driver_pace_gap
+)
 
 
 # Step 1: Load the race session
@@ -78,17 +85,12 @@ session = load_race_session(
 # Step 2: Extract lap data
 laps = extract_lap_data(session)
 
-# Calculate driver pace
+
+# Step 3: Calculate driver pace
 driver_pace = calculate_driver_pace(laps)
 
 print("\nDriver pace comparison:")
 print(driver_pace.to_string(index=False))
-# Step 3: Inspect lap data
-print("\nLap dataset preview:")
-print(laps.head())
-
-print("\nDataset shape:")
-print(laps.shape)
 
 
 # Step 4: Save lap data
@@ -114,11 +116,9 @@ print("\nLap data validation:")
 print("Total lap records:", len(laps))
 print("Unique drivers:", laps["Driver"].nunique())
 
-print("\nLap records per driver:")
-print(
-    laps.groupby("Driver")["LapNumber"]
-    .count()
-    .sort_values(ascending=False)
-)
-
 print("\nMissing lap times:", laps["LapTime"].isna().sum())
+
+
+# Step 6: Generate visualisations
+plot_driver_pace(driver_pace)
+plot_driver_pace_gap(driver_pace)
