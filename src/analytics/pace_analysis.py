@@ -51,3 +51,33 @@ def plot_driver_pace_gap(driver_pace):
     )
     plt.tight_layout()
     plt.show()
+def plot_lap_time_progression(laps):
+    selected_drivers=["HAM","VER","BOT"]
+    plot_data=laps[
+        (laps["Driver"].isin(selected_drivers))
+        &(laps["LapTime"].notna())
+        &(laps["IsAccurate"])
+        &(~ laps["Deleted"])
+    ].copy()
+
+    plot_data["LapTimeSeconds"]=(
+        plot_data["LapTime"].dt.total_seconds()
+    )
+    plt.figure(figsize=(14,7))
+    sns.lineplot(
+        data=plot_data,
+        x="LapNumber",
+        y="LapTimeSeconds",
+        hue="Driver",
+        marker="o"
+    )
+    plt.title(
+        "2021 Bahrain GP - Lap Time Progression",
+        fontsize=16
+    )
+    plt.xlabel("Lap Number")
+    plt.ylabel("Lap Time (seconds)")
+    plt.legend(title="Driver")
+    plt.grid(alpha=0.3)
+    plt.tight_layout()
+    plt.show()

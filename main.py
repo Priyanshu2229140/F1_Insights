@@ -70,7 +70,8 @@ from src.data_processing.lap_analysis import (
 
 from src.analytics.pace_analysis import (
     plot_driver_pace,
-    plot_driver_pace_gap
+    plot_driver_pace_gap,
+    plot_lap_time_progression
 )
 
 
@@ -122,3 +123,4 @@ print("\nMissing lap times:", laps["LapTime"].isna().sum())
 # Step 6: Generate visualisations
 plot_driver_pace(driver_pace)
 plot_driver_pace_gap(driver_pace)
+plot_lap_time_progression(laps)
