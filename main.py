@@ -79,13 +79,10 @@ from src.analytics.tyre_analysis import (
     plot_tyre_compound_pace,
     calculate_tyre_degradation,
     plot_tyre_degradation,
-    calculate_degradation_rate
+    calculate_degradation_rate,
+    plot_degradation_rates,
+    plot_reliable_degradation_rates
 )
-
-
-# ==========================================
-# 1. LOAD F1 SESSION
-# ==========================================
 
 session = load_race_session(
     year=2021,
@@ -95,20 +92,25 @@ session = load_race_session(
 
 laps = extract_lap_data(session)
 
-
-# ==========================================
-# 2. PREPARE LAP TIME DATA
-# ==========================================
-
 laps["LapTimeSeconds"] = (
     laps["LapTime"].dt.total_seconds()
 )
+def remove_lap_time_outliers(group):
 
+    q1 = group["LapTimeSeconds"].quantile(0.25)
+    q3 = group["LapTimeSeconds"].quantile(0.75)
 
-# ==========================================
-# 3. INVESTIGATE BOT​​TAS SUSPICIOUS LAP
-# ==========================================
+    iqr = q3 - q1
 
+    lower_bound = q1 - 1.5 * iqr
+    upper_bound = q3 + 1.5 * iqr
+
+    return group[
+        group["LapTimeSeconds"].between(
+            lower_bound,
+            upper_bound
+        )
+    ]
 bot_check = laps[
     (laps["Driver"] == "BOT")
     & (laps["Compound"] == "MEDIUM")
@@ -154,9 +156,6 @@ print(
         ]
     ].to_string(index=False)
 )
-# ==========================================
-# 4. DRIVER PACE ANALYSIS
-# ==========================================
 
 driver_pace = calculate_driver_pace(laps)
 
@@ -165,11 +164,6 @@ print("\nDriver pace comparison:")
 print(
     driver_pace.to_string(index=False)
 )
-
-
-# ==========================================
-# 5. TYRE COMPOUND ANALYSIS
-# ==========================================
 
 compound_pace = calculate_tyre_compound_pace(laps)
 
@@ -187,26 +181,21 @@ print(
     compound_pace.to_string(index=False)
 )
 
-
-# ==========================================
-# 6. TYRE DEGRADATION ANALYSIS
-# ==========================================
-
 degradation = calculate_tyre_degradation(laps)
-
+print("\nLap time distribution:")
+print(
+    degradation["average_lap_time"].describe()
+)
 print("\nTyre degradation data:")
 
 print(
     degradation.head(20).to_string(index=False)
 )
 degradation_rates = calculate_degradation_rate(degradation)
-
+print("\nNumber of degradation results:", len(degradation_rates))
+print(degradation_rates.to_string(index=False))
 print("\nTyre degradation rates:")
 print(degradation_rates.to_string(index=False))
-
-# ==========================================
-# 7. SAVE PROCESSED LAP DATA
-# ==========================================
 
 project_root = Path(__file__).resolve().parent
 
@@ -226,11 +215,6 @@ laps.to_csv(output_path, index=False)
 
 print(f"\nLap data saved successfully: {output_path}")
 
-
-# ==========================================
-# 8. DATA VALIDATION
-# ==========================================
-
 print("\nLap data validation:")
 
 print("Total lap records:", len(laps))
@@ -238,11 +222,6 @@ print("Total lap records:", len(laps))
 print("Unique drivers:", laps["Driver"].nunique())
 
 print("Missing lap times:", laps["LapTime"].isna().sum())
-
-
-# ==========================================
-# 9. GENERATE VISUALISATIONS
-# ==========================================
 
 plot_driver_pace(driver_pace)
 
@@ -253,3 +232,6 @@ plot_lap_time_progression(laps)
 plot_tyre_compound_pace(compound_pace)
 
 plot_tyre_degradation(degradation)
+
+plot_degradation_rates(degradation_rates)
+plot_reliable_degradation_rates(degradation_rates)
