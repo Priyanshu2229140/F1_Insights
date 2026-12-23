@@ -74,27 +74,140 @@ from src.analytics.pace_analysis import (
     plot_lap_time_progression
 )
 
+from src.analytics.tyre_analysis import (
+    calculate_tyre_compound_pace,
+    plot_tyre_compound_pace,
+    calculate_tyre_degradation,
+    plot_tyre_degradation,
+    calculate_degradation_rate
+)
 
-# Step 1: Load the race session
+
+# ==========================================
+# 1. LOAD F1 SESSION
+# ==========================================
+
 session = load_race_session(
     year=2021,
     grand_prix="Bahrain",
     session_type="R"
 )
 
-
-# Step 2: Extract lap data
 laps = extract_lap_data(session)
 
 
-# Step 3: Calculate driver pace
+# ==========================================
+# 2. PREPARE LAP TIME DATA
+# ==========================================
+
+laps["LapTimeSeconds"] = (
+    laps["LapTime"].dt.total_seconds()
+)
+
+
+# ==========================================
+# 3. INVESTIGATE BOT​​TAS SUSPICIOUS LAP
+# ==========================================
+
+bot_check = laps[
+    (laps["Driver"] == "BOT")
+    & (laps["Compound"] == "MEDIUM")
+    & (laps["TyreLife"] == 5)
+]
+
+print("\nBottas suspicious lap:")
+
+print(
+    bot_check[
+        [
+            "LapNumber",
+            "LapTimeSeconds",
+            "PitInTime",
+            "PitOutTime",
+            "TrackStatus",
+            "IsAccurate",
+            "Deleted"
+        ]
+    ].to_string(index=False)
+)
+
+bot_final_stint = laps[
+    (laps["Driver"] == "BOT")
+    & (laps["LapNumber"].between(48, 57))
+]
+
+print("\nBottas final stint inspection:")
+
+print(
+    bot_final_stint[
+        [
+            "LapNumber",
+            "LapTimeSeconds",
+            "Compound",
+            "Stint",
+            "TyreLife",
+            "FreshTyre",
+            "PitInTime",
+            "PitOutTime",
+            "TrackStatus",
+            "IsAccurate"
+        ]
+    ].to_string(index=False)
+)
+# ==========================================
+# 4. DRIVER PACE ANALYSIS
+# ==========================================
+
 driver_pace = calculate_driver_pace(laps)
 
 print("\nDriver pace comparison:")
-print(driver_pace.to_string(index=False))
+
+print(
+    driver_pace.to_string(index=False)
+)
 
 
-# Step 4: Save lap data
+# ==========================================
+# 5. TYRE COMPOUND ANALYSIS
+# ==========================================
+
+compound_pace = calculate_tyre_compound_pace(laps)
+
+print("\nRaw lap data sample:")
+
+print(
+    laps[
+        ["Driver", "LapNumber", "LapTime", "Compound", "TyreLife"]
+    ].head(15).to_string(index=False)
+)
+
+print("\nTyre compound pace analysis:")
+
+print(
+    compound_pace.to_string(index=False)
+)
+
+
+# ==========================================
+# 6. TYRE DEGRADATION ANALYSIS
+# ==========================================
+
+degradation = calculate_tyre_degradation(laps)
+
+print("\nTyre degradation data:")
+
+print(
+    degradation.head(20).to_string(index=False)
+)
+degradation_rates = calculate_degradation_rate(degradation)
+
+print("\nTyre degradation rates:")
+print(degradation_rates.to_string(index=False))
+
+# ==========================================
+# 7. SAVE PROCESSED LAP DATA
+# ==========================================
+
 project_root = Path(__file__).resolve().parent
 
 output_path = (
@@ -104,23 +217,39 @@ output_path = (
     / "bahrain_2021_race_laps.csv"
 )
 
-output_path.parent.mkdir(parents=True, exist_ok=True)
+output_path.parent.mkdir(
+    parents=True,
+    exist_ok=True
+)
 
 laps.to_csv(output_path, index=False)
 
 print(f"\nLap data saved successfully: {output_path}")
 
 
-# Step 5: Validate lap data
+# ==========================================
+# 8. DATA VALIDATION
+# ==========================================
+
 print("\nLap data validation:")
 
 print("Total lap records:", len(laps))
+
 print("Unique drivers:", laps["Driver"].nunique())
 
-print("\nMissing lap times:", laps["LapTime"].isna().sum())
+print("Missing lap times:", laps["LapTime"].isna().sum())
 
 
-# Step 6: Generate visualisations
+# ==========================================
+# 9. GENERATE VISUALISATIONS
+# ==========================================
+
 plot_driver_pace(driver_pace)
+
 plot_driver_pace_gap(driver_pace)
+
 plot_lap_time_progression(laps)
+
+plot_tyre_compound_pace(compound_pace)
+
+plot_tyre_degradation(degradation)
