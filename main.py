@@ -59,6 +59,8 @@
 # print("\nAvailable info:")
 # print(session.drivers)
 
+
+
 from pathlib import Path
 
 from src.data_collection.fastf1_loader import load_race_session
@@ -81,8 +83,14 @@ from src.analytics.tyre_analysis import (
     plot_tyre_degradation,
     calculate_degradation_rate,
     plot_degradation_rates,
-    plot_reliable_degradation_rates
+    plot_reliable_degradation_rates,
+    compare_degradation_results
 )
+
+
+# ==================================================
+# 1. LOAD F1 SESSION
+# ==================================================
 
 session = load_race_session(
     year=2021,
@@ -92,25 +100,16 @@ session = load_race_session(
 
 laps = extract_lap_data(session)
 
+# Convert lap times into seconds for diagnostics
 laps["LapTimeSeconds"] = (
     laps["LapTime"].dt.total_seconds()
 )
-def remove_lap_time_outliers(group):
 
-    q1 = group["LapTimeSeconds"].quantile(0.25)
-    q3 = group["LapTimeSeconds"].quantile(0.75)
 
-    iqr = q3 - q1
+# ==================================================
+# 2. BOTTAS SUSPICIOUS LAP DIAGNOSTIC
+# ==================================================
 
-    lower_bound = q1 - 1.5 * iqr
-    upper_bound = q3 + 1.5 * iqr
-
-    return group[
-        group["LapTimeSeconds"].between(
-            lower_bound,
-            upper_bound
-        )
-    ]
 bot_check = laps[
     (laps["Driver"] == "BOT")
     & (laps["Compound"] == "MEDIUM")
@@ -157,6 +156,11 @@ print(
     ].to_string(index=False)
 )
 
+
+# ==================================================
+# 3. DRIVER PACE ANALYSIS
+# ==================================================
+
 driver_pace = calculate_driver_pace(laps)
 
 print("\nDriver pace comparison:")
@@ -165,13 +169,24 @@ print(
     driver_pace.to_string(index=False)
 )
 
+
+# ==================================================
+# 4. TYRE COMPOUND ANALYSIS
+# ==================================================
+
 compound_pace = calculate_tyre_compound_pace(laps)
 
 print("\nRaw lap data sample:")
 
 print(
     laps[
-        ["Driver", "LapNumber", "LapTime", "Compound", "TyreLife"]
+        [
+            "Driver",
+            "LapNumber",
+            "LapTime",
+            "Compound",
+            "TyreLife"
+        ]
     ].head(15).to_string(index=False)
 )
 
@@ -181,21 +196,101 @@ print(
     compound_pace.to_string(index=False)
 )
 
-degradation = calculate_tyre_degradation(laps)
-print("\nLap time distribution:")
-print(
-    degradation["average_lap_time"].describe()
+
+# ==================================================
+# 5. TYRE DEGRADATION: BASELINE VS IQR
+# ==================================================
+
+# Baseline: valid laps without IQR filtering
+degradation_baseline = calculate_tyre_degradation(
+    laps,
+    apply_iqr=False
 )
-print("\nTyre degradation data:")
+
+# Filtered: valid laps with IQR filtering
+degradation_filtered = calculate_tyre_degradation(
+    laps,
+    apply_iqr=True
+)
+
+
+# ==================================================
+# 6. LAP TIME DISTRIBUTION COMPARISON
+# ==================================================
+
+print("\n========== IQR COMPARISON ==========")
 
 print(
-    degradation.head(20).to_string(index=False)
+    "\nBaseline observations:",
+    len(degradation_baseline)
 )
-degradation_rates = calculate_degradation_rate(degradation)
-print("\nNumber of degradation results:", len(degradation_rates))
-print(degradation_rates.to_string(index=False))
-print("\nTyre degradation rates:")
-print(degradation_rates.to_string(index=False))
+
+print(
+    "IQR-filtered observations:",
+    len(degradation_filtered)
+)
+
+print("\nBaseline lap-time distribution:")
+
+print(
+    degradation_baseline["average_lap_time"].describe()
+)
+
+print("\nIQR-filtered lap-time distribution:")
+
+print(
+    degradation_filtered["average_lap_time"].describe()
+)
+
+
+# ==================================================
+# 7. DEGRADATION REGRESSION ANALYSIS
+# ==================================================
+
+# Regression without IQR filtering
+degradation_rates_baseline = calculate_degradation_rate(
+    degradation_baseline
+)
+
+# Regression with IQR filtering
+degradation_rates_filtered = calculate_degradation_rate(
+    degradation_filtered
+)
+
+
+print("\n========== BASELINE DEGRADATION RATES ==========")
+
+print(
+    degradation_rates_baseline.to_string(index=False)
+)
+
+
+print("\n========== IQR-FILTERED DEGRADATION RATES ==========")
+
+print(
+    degradation_rates_filtered.to_string(index=False)
+)
+
+
+# ==================================================
+# 8. REGRESSION SENSITIVITY COMPARISON
+# ==================================================
+
+comparison = compare_degradation_results(
+    degradation_rates_baseline,
+    degradation_rates_filtered
+)
+
+print("\n========== REGRESSION SENSITIVITY COMPARISON ==========")
+
+print(
+    comparison.to_string(index=False)
+)
+
+
+# ==================================================
+# 9. SAVE PROCESSED LAP DATA
+# ==================================================
 
 project_root = Path(__file__).resolve().parent
 
@@ -215,7 +310,12 @@ laps.to_csv(output_path, index=False)
 
 print(f"\nLap data saved successfully: {output_path}")
 
-print("\nLap data validation:")
+
+# ==================================================
+# 10. DATA VALIDATION
+# ==================================================
+
+print("\n========== LAP DATA VALIDATION ==========")
 
 print("Total lap records:", len(laps))
 
@@ -223,15 +323,27 @@ print("Unique drivers:", laps["Driver"].nunique())
 
 print("Missing lap times:", laps["LapTime"].isna().sum())
 
+
+# ==================================================
+# 11. VISUALISATIONS
+# ==================================================
+
+# Driver pace
 plot_driver_pace(driver_pace)
 
 plot_driver_pace_gap(driver_pace)
 
 plot_lap_time_progression(laps)
 
+
+# Tyre compound
 plot_tyre_compound_pace(compound_pace)
 
-plot_tyre_degradation(degradation)
 
-plot_degradation_rates(degradation_rates)
-plot_reliable_degradation_rates(degradation_rates)
+# Tyre degradation
+# Using IQR-filtered results for the current charts
+plot_tyre_degradation(degradation_filtered)
+
+plot_degradation_rates(degradation_rates_filtered)
+
+plot_reliable_degradation_rates(degradation_rates_filtered)

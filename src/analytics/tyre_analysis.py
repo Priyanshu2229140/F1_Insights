@@ -82,9 +82,8 @@ def remove_lap_time_outliers(group):
     return filtered_group
 
 
-def calculate_tyre_degradation(laps):
 
-    # 1. Filter valid lap records
+def calculate_tyre_degradation(laps, apply_iqr=True):
     clean_laps = laps[
         (laps["IsAccurate"])
         & (laps["LapTime"].notna())
@@ -93,7 +92,6 @@ def calculate_tyre_degradation(laps):
         & (laps["PitInTime"].isna())
         & (laps["PitOutTime"].isna())
     ].copy()
-
 
     clean_laps["LapTimeSeconds"] = (
         clean_laps["LapTime"].dt.total_seconds()
@@ -105,29 +103,29 @@ def calculate_tyre_degradation(laps):
         )
     ].copy()
 
+    # Apply IQR filtering only when requested
+    if apply_iqr:
+        filtered_groups = []
 
-    filtered_groups = []
-
-    grouped = clean_laps.groupby(
-        ["Driver", "Compound", "Stint"],
-        sort=False
-    )
-
-    for _, group in grouped:
-
-        filtered_group = remove_lap_time_outliers(group)
-
-        filtered_groups.append(filtered_group)
-
-
-    if filtered_groups:
-        clean_laps = pd.concat(
-            filtered_groups,
-            ignore_index=True
+        grouped = clean_laps.groupby(
+            ["Driver", "Compound", "Stint"],
+            sort=False
         )
-    else:
-        clean_laps = clean_laps.iloc[0:0].copy()
 
+        for _, group in grouped:
+            filtered_groups.append(
+                remove_lap_time_outliers(group)
+            )
+
+        if filtered_groups:
+            clean_laps = pd.concat(
+                filtered_groups,
+                ignore_index=True
+            )
+        else:
+            clean_laps = clean_laps.iloc[0:0].copy()
+
+    # Aggregate lap times by tyre age
     degradation = (
         clean_laps
         .groupby(
@@ -141,6 +139,7 @@ def calculate_tyre_degradation(laps):
     )
 
     return degradation
+
 def plot_tyre_degradation(degradation):
 
     selected_drivers = ["HAM", "VER", "BOT"]
@@ -329,3 +328,35 @@ def plot_reliable_degradation_rates(degradation_rates):
     plt.ylabel("Driver / Compound / Stint")
     plt.tight_layout()
     plt.show()
+
+
+def compare_degradation_results(baseline, filtered):
+    comparison = baseline.merge(
+        filtered,
+        on=["Driver", "Compound", "Stint"],
+        suffixes=("_baseline", "_iqr"),
+        how="outer"
+    )
+
+    comparison["rate_difference"] = (
+        comparison["degradation_rate_iqr"]
+        - comparison["degradation_rate_baseline"]
+    )
+
+    comparison["r_squared_difference"] = (
+        comparison["r_squared_iqr"]
+        - comparison["r_squared_baseline"]
+    )
+
+    comparison["observations_removed"] = (
+        comparison["tyre_age_observations_baseline"]
+        - comparison["tyre_age_observations_iqr"]
+    )
+
+    comparison = comparison.sort_values(
+        by="rate_difference",
+        key=lambda values: values.abs(),
+        ascending=False
+    )
+
+    return comparison
